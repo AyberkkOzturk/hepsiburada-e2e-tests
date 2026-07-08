@@ -1,0 +1,12 @@
+{
+  "browser": "chrome",
+  "implicitWait": "10",
+  "pageLoadTimeout": "30",
+  "explicitWait": "15",
+  "headless": "false",
+  "url": "https://www.hepsiburada.com",
+  "email": "YOUR_EMAIL_HERE",
+  "password": "YOUR_PASSWORD_HERE",
+  "keyword": "bilgisayar",
+  "emptyBasketText": "Sepetin şu an boş Sepetini Hepsiburada'nın fırsatlarla dolu dünyasından doldurmak için aşağıdaki ürünleri incelemeye başlayabilirsin."
+}
