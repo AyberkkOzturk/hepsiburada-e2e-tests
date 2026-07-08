@@ -31,3 +31,10 @@ Read more about [Step implementations in Java](http://getgauge.io/documentation/
 ```
 mvn test
 ```
+
+## Kurulum
+
+1. Bu repo'yu klonlayın
+2. `src/test/resources/config.example.json` dosyasını aynı klasöre `config.json` adıyla kopyalayın
+3. `config.json` içindeki `email` ve `password` alanlarını kendi bilgilerinizle doldurun
+4. Testleri çalıştırın: `gauge run specs`

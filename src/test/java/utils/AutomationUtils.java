@@ -150,9 +150,7 @@ public class AutomationUtils {
         By locator = LocatorReader.getBy(elementName);
         WebDriverWait nativeWait = new WebDriverWait(getDriver(), Duration.ofSeconds(20));
 
-        WebElement element = nativeWait.until(ExpectedConditions.visibilityOfElementLocated(locator));
 
-        // Metin dolana kadar bekle (boş render anını yakalamamak için)
         nativeWait.until(d -> !d.findElement(locator).getText().trim().isEmpty());
 
         String actualText = getDriver().findElement(locator).getText().trim();
@@ -213,7 +211,7 @@ public class AutomationUtils {
         By basketValue = LocatorReader.getBy("ProductValue");
         WebElement basketBtn = wait.until(ExpectedConditions.visibilityOfElementLocated(basketValue));
         int basket = Integer.parseInt(basketBtn.getAttribute("value"));
-        Assertions.assertTrue(basket > 0, "Sepet boş veya ürün adedi artmadı!");
+        Assertions.assertTrue(basket > 0, "Sepet boş");
 
         By basketTitleLocator = LocatorReader.getBy("basketProductTitle");
         WebElement basketTitleElement = wait.until(ExpectedConditions.visibilityOfElementLocated(basketTitleLocator));
