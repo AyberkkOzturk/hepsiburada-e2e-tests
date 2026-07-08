@@ -1,0 +1,18 @@
+# Ön Koşulları Sağla ve Giriş Yap
+* Hepsiburada "url" adresine git
+* Giriş yap menüsünden giriş ekranına geçiş yap
+* Giriş ekranındaki email alanına "email" anahtarini doldur
+* Giriş ekranındaki password alanına "password" anahtarini doldur
+* Giriş formundaki submit butonuna tıkla
+* Profil alanında giriş başarısını kontrol et
+
+# Ürünü ara ve hedef ürüne odaklan
+* Arama menüsüne "keyword" anahtarını yaz ve Enter'a bas
+* Arama sonuçlarının "keyword" için listelendiğini doğrula ve 2. satır 1. sütundaki ürüne tıkla
+
+# Ürünü sepete ekle ve doğrula
+* Ürünü sepete ekle ve sepete git
+* Ürünün başarıyla sepete eklendiğini doğrula
+
+# Sepeti boşalt ve doğrula
+* Ürünü sepetten "emptyBasketText" mesajıyla çıkart ve sepetin boş olduğunu doğrula

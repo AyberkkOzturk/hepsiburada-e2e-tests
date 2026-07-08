@@ -1,0 +1,106 @@
+[
+  {
+    "name": "myAccountSection",
+    "type": "css",
+    "value": "div[id='myAccount']"
+  },
+  {
+    "name": "loginDropdownButton",
+    "type": "id",
+    "value": "login"
+  },
+  {
+    "name": "emailInput",
+    "type": "css",
+    "value": "input[id='txtUserName']:first-of-type"
+  },
+  {
+    "name": "passwordInput",
+    "type": "css",
+    "value": "input[id='txtPassword']:first-of-type"
+  },
+  {
+    "name": "loginSubmitButton",
+    "type": "css",
+    "value": "button[id='btnLogin']"
+  },
+  {
+    "name": "myAccountSpan",
+    "type": "xpath",
+    "value": "//span[text()='Hesabım']"
+  },
+  {
+    "name": "cookieShadowHost",
+    "type": "css",
+    "value": "efilli-layout-dynamic"
+  },
+  {
+    "name": "cookieAcceptBtn",
+    "type": "css",
+    "value": "div[data-name='Accept Button']"
+  },
+  {
+    "name": "searchInput",
+    "type": "css",
+    "value": "input[data-test-id='search-bar-input']"
+  },
+
+
+
+  {
+    "name": "searchResultSummary",
+    "type": "css",
+    "value": "div[class*='searchResultSummaryNewDesign']"
+  },
+  {
+    "name": "targetProductTitle",
+    "type": "css",
+    "value": "li[id='i4'] h2[data-test-id*='title']"
+  },
+
+  {
+    "name": "quickAddToBasketBtn",
+    "type": "css",
+    "value": "li[id='i4'] div[class*='priceInfo']"
+  },
+  {
+    "name": "variantAddBtn",
+    "type": "css",
+    "value": "button[data-test-id='variant-add-to-cart-button']"
+  },
+  {
+    "name": "basketToastMessage",
+    "type": "css",
+    "value": "div[class*='hb-toast'], div[class*='notification'], .checkoutui-ProductOnBasketHeader"
+  },
+  {
+    "name": "BasketButton",
+    "type": "xpath",
+    "value": "//span[text()='Sepetim']"
+  },
+  {
+    "name": "basketProductTitle",
+    "type": "css",
+    "value": "div[class='product_name_2Klj3']"
+  },
+  {
+    "name": "ProductValue",
+    "type": "css",
+    "value": "input[name='quantity']"
+  },
+  {
+    "name": "basketDeleteBtn",
+    "type": "css",
+    "value": "div[class='basket_delete_1U-UX']"
+  },
+  {
+    "name": "basketDeleteConfirmBtn",
+    "type": "xpath",
+    "value": "//button[text()='Tümünü sil']"
+  },
+  {
+    "name": "emptyBasketMessage",
+    "type": "css",
+    "value": "div[class='content_Z9h8v']"
+  }
+]
