@@ -10,6 +10,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import java.time.Duration;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.concurrent.ThreadLocalRandom;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.locks.LockSupport;
 
@@ -133,15 +134,14 @@ public class AutomationUtils {
         WebElement element = getWait().until(ExpectedConditions.elementToBeClickable(by));
         element.clear();
 
-        Actions actions = new Actions(getDriver());
-        actions.moveToElement(element).click().perform();
+        Actions a = new Actions(getDriver());
+        a.moveToElement(element).click();
 
-        java.util.Random random = new java.util.Random();
         for (char ch : textValue.toCharArray()) {
-            actions.sendKeys(String.valueOf(ch)).perform();
-            long randomDelay = 60 + random.nextInt(120);
-            LockSupport.parkNanos(TimeUnit.MILLISECONDS.toNanos(randomDelay));
+            a.sendKeys(String.valueOf(ch))
+                    .pause(Duration.ofMillis(ThreadLocalRandom.current().nextInt(60, 180)));
         }
+        a.perform();
     }
 
 
