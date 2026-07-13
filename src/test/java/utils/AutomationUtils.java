@@ -8,8 +8,6 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
-import java.util.ArrayList;
-import java.util.List;
 import java.util.concurrent.ThreadLocalRandom;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.locks.LockSupport;
@@ -163,6 +161,7 @@ public class AutomationUtils {
         );
     }
 
+
     public static void clickAndVerifyToastWithOptionalPopup(String actionElementName, String optionalPopupName, String toastElementName) {
         WebDriverWait wait = new WebDriverWait(getDriver(), Duration.ofSeconds(15));
         Actions actions = new Actions(getDriver());
@@ -186,6 +185,8 @@ public class AutomationUtils {
         By toastLocator = LocatorReader.getBy(toastElementName);
         WebElement toastElement = wait.until(ExpectedConditions.visibilityOfElementLocated(toastLocator));
         System.out.println("Toast mesajı başarıyla yakalandı: '" + toastElement.getText().trim() + "'");
+
+
 
         getDriver().navigate().refresh();
         wait.until(webDriver -> js.executeScript("return document.readyState").equals("complete"));
