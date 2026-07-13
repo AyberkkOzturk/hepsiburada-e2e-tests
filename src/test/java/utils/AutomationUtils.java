@@ -161,8 +161,7 @@ public class AutomationUtils {
         );
     }
 
-
-    public static void clickAndVerifyToastWithOptionalPopup(String actionElementName, String optionalPopupName, String toastElementName) {
+    public static void clickToastPopup(String actionElementName, String optionalPopupName, String toastElementName) {
         WebDriverWait wait = new WebDriverWait(getDriver(), Duration.ofSeconds(15));
         Actions actions = new Actions(getDriver());
         JavascriptExecutor js = (JavascriptExecutor) getDriver();

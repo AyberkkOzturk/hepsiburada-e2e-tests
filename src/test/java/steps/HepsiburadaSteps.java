@@ -72,7 +72,7 @@ public class HepsiburadaSteps {
     public void addProductToBasketAndGo() {
         detailPageProductTitle = AutomationUtils.getElementText("targetProductTitle");
 
-        AutomationUtils.clickAndVerifyToastWithOptionalPopup(
+        AutomationUtils.clickToastPopup(
                 "quickAddToBasketBtn",
                 "variantAddBtn",
                 "basketToastMessage"
